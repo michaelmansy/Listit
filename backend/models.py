@@ -2,11 +2,11 @@
 from config import db
 
 # define the data and their types
-class Contact(db.model):
-    id = db.column(db.integer, primary_key=True)
-    first_name = db.column(db.string(80), unique=False, nullable=False)
-    last_name = db.column(db.string(80), unique=False, nullable=False)
-    email = db.column(db.string(120), unique=False, nullable=False)
+class Contact(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    first_name = db.Column(db.String(80), unique=False, nullable=False)
+    last_name = db.Column(db.String(80), unique=False, nullable=False)
+    email = db.Column(db.String(120), unique=False, nullable=False)
 
 
     # convert the data to json to be able to communicate with the API
